@@ -1,0 +1,621 @@
+﻿record_id,date_added,status,lead_of,lead__company_name,lead_type,domestic__international,destination,from_date,to_date,pax,rooms,date_order_issue
+Record 0001,2025-05-26,Lost,Employee 04,Company 141,GROUP TOUR,INT,Vietnam,2025-08-06,2025-08-10,18,9.0,False
+Record 0002,2025-05-26,Done,Employee 04,Company 226,GROUP TOUR,INT,Phuket,2025-08-08,2025-08-10,70,35.0,False
+Record 0003,2025-05-26,Lost,Employee 04,Company 251,GROUP TOUR,INT,Thailand,2025-06-08,2025-06-12,30,15.0,False
+Record 0004,2025-05-26,Lost,Employee 04,Company 251,GROUP TOUR,INT,Thailand,2025-07-01,2025-07-05,340,120.0,False
+Record 0005,2025-05-26,Lost,Employee 04,Company 251,FIT TOUR,INT,Thailand,2025-06-09,2025-06-14,2,1.0,False
+Record 0006,2025-05-26,Lost,Employee 04,Company 303,GROUP TOUR,INT,Singapore,2025-07-10,2025-07-14,147,74.0,False
+Record 0007,2025-05-26,Lost,Employee 04,Company 303,GROUP TOUR,INT,Thailand,2025-07-10,2025-07-14,38,19.0,False
+Record 0008,2025-05-26,Lost,Employee 04,Company 303,GROUP TOUR,INT,Vietnam,,,29,15.0,False
+Record 0009,2025-05-26,Lost,Employee 04,Company 303,GROUP TOUR,INT,Dubai,,,29,15.0,False
+Record 0010,2025-05-26,Lost,Employee 04,Company 303,GROUP TOUR,DOM,Kerala,,,73,37.0,False
+Record 0011,2025-05-26,Lost,Employee 04,Company 303,GROUP TOUR,DOM,Cordalia Cruise,,,89,45.0,False
+Record 0012,2025-05-26,Done,Employee 04,Company 011,FIT TOUR,INT,Bhutan,2025-06-03,2025-06-08,4,2.0,False
+Record 0013,2025-05-26,Done,Employee 04,Company 011,GROUP TOUR,DOM,Ooty - Conoor,2025-06-26,2025-06-29,35,17.0,False
+Record 0014,2025-05-26,Lost,Employee 04,Company 236,GROUP TOUR,INT,Thailand,2025-06-11,2025-06-15,13,6.0,False
+Record 0015,2025-05-26,Lost,Employee 04,Company 069,FIT TOUR,INT,Vietnam,2025-07-05,2025-07-11,4,2.0,False
+Record 0016,2025-05-26,Done,Employee 04,Company 167,GROUP TOUR,INT,Malaysia,2025-06-13,2025-06-17,11,4.0,False
+Record 0017,2025-05-27,Lost,Employee 02,Company 077,GROUP TOUR,DOM,Goa,2025-06-15,2025-06-18,40,20.0,False
+Record 0018,2025-05-27,Lost,Employee 02,Company 099,FIT TOUR,DOM,Odisha,2025-07-21,2025-07-24,6,3.0,False
+Record 0019,2025-05-27,Lost,Employee 04,Company 251,GROUP TOUR,INT,Sri Lanka,2025-06-10,2025-06-13,40,20.0,False
+Record 0020,2025-05-29,Lost,Employee 04,,FIT TOUR,INT,Maldives,2025-06-05,2025-06-09,4,1.0,False
+Record 0021,2025-05-29,Lost,Employee 02,Company 364,FIT TOUR,INT,Vietnam,2025-08-13,2025-08-19,2,1.0,False
+Record 0022,2025-05-29,Done,Employee 02,Company 171,FIT TOUR,INT,Mauritius,2025-07-08,2025-07-13,2,1.0,False
+Record 0023,2025-05-30,Lost,Employee 04,Company 167,GROUP TOUR,DOM,Kashmir,2025-07-05,2025-07-09,45,23.0,False
+Record 0024,2025-05-30,Lost,Employee 04,Company 121,FIT TOUR,DOM,Sikkim & Darjeeling,2025-06-15,2025-06-20,12,4.0,False
+Record 0025,2025-05-31,Lost,Employee 04,Company 167,GROUP TOUR,INT,Vietnam,2025-08-06,2025-08-10,18,9.0,False
+Record 0026,2025-06-01,Lost,Employee 06,Company 281,GROUP TOUR,DOM,Goa,2025-07-01,2025-07-03,60,30.0,False
+Record 0027,2025-06-03,Done,Employee 04,Company 353,FIT TOUR,INT,Malaysia,2025-06-08,2025-06-11,7,3.0,False
+Record 0028,2025-06-02,Done,Employee 04,Company 236,FIT TOUR,INT,Thailand,2025-06-02,2025-06-08,2,1.0,False
+Record 0029,2025-05-30,Done,Employee 02,Company 095,FIT TOUR,DOM,Goa,2025-06-01,,11,,False
+Record 0030,2025-06-03,Done,Employee 02,Company 095,FLIGHT BOOKING,DOM,Goa,2025-06-05,,12,,False
+Record 0031,2025-06-02,Lost,Employee 02,Company 354,FIT TOUR,INT,Thailand,2025-06-20,2025-06-25,5,3.0,False
+Record 0032,2025-06-02,Lost,Employee 02,Company 069,MICE,INT,Vietnam,2025-09-08,2025-09-14,31,31.0,False
+Record 0033,2025-06-02,Lost,Employee 02,Company 026,FIT TOUR,INT,Vietnam,2025-06-10,2025-06-17,5,2.0,False
+Record 0034,2025-06-03,Lost,Employee 04,Company 017,FIT TOUR,INT,Vietnam,2025-06-18,2025-06-23,6,3.0,False
+Record 0035,2025-06-03,Lost,Employee 02,Company 024,FIT TOUR,INT,Thailand,2025-06-21,2025-06-27,4,1.0,False
+Record 0036,2025-06-04,Lost,Employee 04,Company 241,FIT TOUR,INT,Vietnam,2025-07-05,2025-07-09,8,3.0,False
+Record 0037,,Lost,Employee 02,,FIT TOUR,DOM,Manali,2025-06-07,2025-06-10,2,1.0,False
+Record 0038,2025-06-05,Done,Employee 04,Company 011,GROUP TOUR,DOM,Meghalaya,2025-07-25,2025-07-28,38,16.0,False
+Record 0039,2025-06-06,Lost,Employee 06,Company 054,FIT TOUR,DOM,Goa,2025-09-27,2025-09-30,4,2.0,False
+Record 0040,2025-06-06,Done,Employee 04,Company 159,FIT TOUR,DOM,Goa & Gokarna,2025-06-09,2025-06-13,2,1.0,False
+Record 0041,2025-06-07,Lost,Employee 02,Company 015,FIT TOUR,DOM,Ooty - Conoor,2025-06-13,2025-06-16,4,1.0,False
+Record 0042,2025-06-07,Lost,Employee 04,Company 031,FIT TOUR,INT,Vietnam,2025-07-01,2025-09-30,4,2.0,False
+Record 0043,2025-06-09,Lost,Employee 02,Company 075,FIT TOUR,DOM,Kochi & Munnar,2025-06-12,2025-06-15,4,0.0,False
+Record 0044,2025-06-10,Lost,Employee 04,,FIT TOUR,INT,Bali,2025-07-15,2025-07-20,2,1.0,False
+Record 0045,2025-06-10,Lost,Employee 04,,FIT TOUR,INT,Thailand,2025-07-15,2025-07-19,4,2.0,False
+Record 0046,2025-06-10,Lost,Employee 06,Company 158,FIT TOUR,INT,Thailand,2025-07-12,2025-07-17,5,2.0,False
+Record 0047,2025-06-10,Lost,Employee 04,Company 031,FIT TOUR,DOM,Goa,2025-06-14,2025-06-18,5,2.0,False
+Record 0048,2025-06-10,Done,Employee 04,,FIT TOUR,DOM,Goa,2025-06-12,2025-06-15,8,4.0,False
+Record 0049,2025-06-12,Lost,Employee 04,Company 156,GROUP TOUR,INT,Nepal / Srilanka,2025-07-10,2025-07-15,10,5.0,False
+Record 0050,2025-06-12,Lost,Employee 02,Company 255,FIT TOUR,INT,Thailand,2025-12-01,2025-12-10,6,3.0,False
+Record 0051,2025-06-12,Lost,Employee 04,Company 251,GROUP TOUR,INT,Thailand,2025-07-21,2025-07-25,80,40.0,False
+Record 0052,2025-06-12,Lost,Employee 04,Company 251,GROUP TOUR,INT,Singapore,2025-07-26,2025-07-30,161,81.0,False
+Record 0053,2025-06-13,Lost,Employee 04,Company 332,GROUP TOUR,DOM,Goa,2025-08-25,2025-08-27,40,20.0,False
+Record 0054,2025-06-14,Lost,Employee 06,Company 158,FIT TOUR,DOM,Kanyakumari,2025-10-27,,5,2.0,False
+Record 0055,2025-06-13,Lost,Employee 04,Company 107,FIT TOUR,DOM,Sikkim & Darjeeling,2025-06-20,2025-06-26,4,2.0,False
+Record 0056,2025-06-13,Lost,Employee 04,Company 301,FIT TOUR,DOM,Vizag,2025-06-21,2025-06-24,4,1.0,False
+Record 0057,2025-06-17,Lost,Employee 04,Company 273,GROUP TOUR,INT,Thailand,2025-09-01,,20,10.0,False
+Record 0058,2025-06-17,Lost,Employee 04,Company 301,GROUP TOUR,INT,Thailand,2025-07-15,2025-07-16,30,15.0,False
+Record 0059,2025-06-18,Lost,Employee 02,Company 242,FIT TOUR,INT,Vietnam,2025-07-18,2025-07-26,3,1.0,False
+Record 0060,2025-06-18,Done,Employee 04,Company 236,FIT TOUR,INT,Thailand,2025-07-04,2025-07-06,11,,False
+Record 0061,2025-06-19,Lost,Employee 06,Company 158,FIT TOUR,INT,Vietnam,2025-08-21,2025-08-31,2,1.0,False
+Record 0062,2025-06-20,Lost,Employee 04,Company 307,GROUP TOUR,DOM,Goa,2025-09-01,2025-09-03,80,40.0,False
+Record 0063,2025-06-21,Lost,Employee 02,Company 319,FIT TOUR,DOM,Maharastra,2025-07-03,2025-07-06,3,1.0,False
+Record 0064,2025-06-23,Lost,Employee 04,Company 011,GROUP TOUR,DOM,"Agra, Mathura & Delhi",2025-07-11,2025-07-14,30,15.0,False
+Record 0065,2025-06-21,Done,Employee 04,Company 011,GROUP TOUR,DOM,Goa,2025-07-26,2025-07-28,42,21.0,False
+Record 0066,2025-06-23,Lost,Employee 04,Company 301,GROUP TOUR,DOM,Daman And Diu,2025-07-30,2025-08-03,16,8.0,False
+Record 0067,2025-06-23,Lost,Employee 02,Company 006,GROUP TOUR,DOM,Puri,2025-08-10,2025-08-11,25,10.0,False
+Record 0068,2025-06-25,Lost,Employee 04,Company 011,GROUP TOUR,DOM,"Jaipur, Jodhpur, Udaipur & Jaisalmer",2025-07-11,2025-07-14,30,15.0,False
+Record 0069,2025-06-26,Done,Employee 04,Company 304,GROUP TOUR,INT,Nepal,2025-07-11,2025-07-15,10,3.0,False
+Record 0070,2025-06-28,Lost,Employee 04,Company 307,FIT TOUR,DOM,Goa,2025-07-02,2025-07-04,2,1.0,False
+Record 0071,2025-06-30,Lost,Employee 04,Company 141,GROUP TOUR,INT,"Thailand
+(Phuket & Krabi)",2025-07-07,2025-07-11,20,10.0,False
+Record 0072,2025-07-01,Done,Employee 06,Company 284,FIT TOUR,DOM,Goa,2025-07-10,2025-07-14,4,2.0,False
+Record 0073,2025-07-02,Lost,Employee 02,Company 231,FIT TOUR,DOM,Ooty- Kodaikanal,2025-07-15,2025-07-20,2,1.0,False
+Record 0074,2025-07-03,Lost,Employee 02,Company 198,GROUP TOUR,INT,Cruise,2025-08-30,2025-09-01,50,25.0,False
+Record 0075,2025-07-07,Done,Employee 02,Company 283,FIT TOUR,INT,Dubai,2025-07-22,2025-07-26,3,1.0,False
+Record 0076,2025-07-07,Lost,Employee 04,Company 283,FIT TOUR,INT,Bali,2025-08-17,2025-08-22,4,2.0,False
+Record 0077,2025-07-07,Done,Employee 04,Company 233,FIT TOUR,INT,Thailand,2025-08-15,2025-08-19,4,2.0,False
+Record 0078,2025-07-08,Done,Employee 04,Company 236,FIT TOUR,INT,Thailand,2025-11-03,2025-11-09,3,1.0,False
+Record 0079,2025-07-07,Lost,Employee 02,Company 203,FIT TOUR,DOM,Goa,2025-07-18,2025-07-22,4,2.0,False
+Record 0080,2025-07-09,Done,Employee 04,Company 303,GROUP TOUR,INT,Dubai,2025-07-19,2025-07-23,30,15.0,False
+Record 0081,2025-07-16,Lost,Employee 04,Company 285,GROUP TOUR,INT,Thailand,2025-07-26,2025-07-29,10,5.0,False
+Record 0082,2025-07-17,Done,Employee 04,Company 283,FIT TOUR,INT,Singapore/ Malaysia,2025-08-07,2025-08-12,4,2.0,False
+Record 0083,2025-07-17,Done,Employee 04,Company 283,FIT TOUR,INT,Singapore/ Malaysia,2025-08-15,2025-08-20,4,2.0,False
+Record 0084,2025-07-17,Lost,Employee 04,Company 283,FIT TOUR,INT,Singapore/ Malaysia,2025-08-15,2025-08-20,4,2.0,False
+Record 0085,2025-07-18,Lost,Employee 02,,FIT TOUR,DOM,Goa,2025-07-19,2025-07-21,4,1.0,False
+Record 0086,2025-07-19,Done,Employee 04,Company 133,FIT TOUR,INT,Thailand,2025-08-09,2025-08-13,6,3.0,False
+Record 0087,2025-07-20,Lost,Employee 06,Company 054,GROUP TOUR,DOM,Goa,2026-02-01,,18,1.0,False
+Record 0088,2025-07-20,Done,Employee 02,Company 198,FIT TOUR,INT,Dubai,2025-07-23,,7,3.0,False
+Record 0089,2025-07-22,Lost,Employee 04,,GROUP TOUR,INT,Europe (Zurich & Paris),2025-10-22,2025-10-27,4,2.0,False
+Record 0090,2025-06-05,Done,Employee 04,Company 011,GROUP TOUR,DOM,Meghalaya,2025-08-09,2025-08-12,30,15.0,False
+Record 0091,2025-07-30,Lost,Employee 06,Company 158,FIT TOUR,DOM,"Hampi, Karnataka",2025-10-03,2025-10-07,2,1.0,False
+Record 0092,2025-07-28,Done,Employee 04,Company 134,GROUP TOUR,DOM,Goa,2025-08-05,2025-08-08,40,20.0,False
+Record 0093,2025-07-28,Lost,Employee 04,Company 251,GROUP TOUR,INT,Dubai,2025-08-17,,40,40.0,False
+Record 0094,2025-07-28,Lost,Employee 04,Company 251,GROUP TOUR,INT,Dubai,2025-08-20,,80,40.0,False
+Record 0095,2025-07-31,Done,Employee 04,Company 184,GROUP TOUR,INT,Thailand,2025-08-22,2025-08-24,60,,False
+Record 0096,2025-07-31,Lost,Employee 04,Company 361,GROUP TOUR,DOM,Goa,2025-10-17,,10,,False
+Record 0097,2025-08-04,Lost,Employee 04,Company 302,FIT TOUR,DOM,Himachal,2025-10-20,2025-10-20,10,5.0,False
+Record 0098,2025-08-05,Lost,Employee 04,Company 028,FIT TOUR,DOM,Rameswaram,2025-11-01,2025-11-05,3,1.0,False
+Record 0099,2025-08-07,Lost,Employee 04,,GROUP TOUR,DOM,Goa,2025-09-13,2025-09-15,26,13.0,False
+Record 0100,2025-08-09,Lost,Employee 04,,GROUP TOUR,DOM,Goa,2025-09-23,2025-09-25,100,50.0,False
+Record 0101,2025-08-09,Lost,Employee 04,,GROUP TOUR,INT,Thailand,2025-09-03,2025-09-10,150,75.0,False
+Record 0102,2025-08-14,Lost,Employee 04,Company 225,FIT TOUR,DOM,Goa,2025-08-21,2025-08-23,8,3.0,False
+Record 0103,2025-08-14,Lost,Employee 04,Company 087,FIT TOUR,DOM,Goa,2025-08-25,2025-08-27,4,2.0,False
+Record 0104,2025-08-16,Lost,Employee 04,Company 303,FIT TOUR,DOM,Kerala,2025-08-24,2025-08-27,4,2.0,False
+Record 0105,2025-08-16,Lost,Employee 04,Company 303,FIT TOUR,DOM,Goa,2025-08-24,2025-08-27,4,2.0,False
+Record 0106,2025-08-16,Done,Employee 04,Company 011,GROUP TOUR,DOM,Meghalaya,2025-09-11,2025-09-14,41,16.0,False
+Record 0107,2025-08-16,Done,Employee 04,Company 011,GROUP TOUR,DOM,Goa,2025-09-07,2025-09-09,32,16.0,False
+Record 0108,2025-08-18,Done,Employee 04,Company 061,GROUP TOUR,INT,Thailand,2025-09-10,2025-09-12,48,24.0,False
+Record 0109,2025-08-19,Lost,Employee 04,Company 333,FIT TOUR,INT,"Nepal, Malaysia & Sri Lanka",2025-10-07,2025-10-11,4,2.0,False
+Record 0110,2025-08-20,Lost,Employee 06,Company 142,FIT TOUR,DOM,Kerala,2025-09-13,2025-09-16,3,1.0,False
+Record 0111,2025-08-20,Lost,Employee 06,Company 245,FIT TOUR,INT,Thailand,2025-10-04,2025-10-08,6,2.0,False
+Record 0112,2025-08-21,Lost,Employee 04,Company 303,GROUP TOUR,INT,Dubai,2025-09-18,2025-09-21,26,13.0,False
+Record 0113,2025-08-21,Lost,Employee 04,Company 082,GROUP TOUR,DOM,Goa,2025-09-02,2025-09-05,10,5.0,False
+Record 0114,2025-09-21,Lost,Employee 04,Company 056,GROUP TOUR,DOM,Goa,2025-09-06,2025-09-09,10,5.0,False
+Record 0115,2025-08-21,Lost,Employee 04,Company 303,GROUP TOUR,INT,Malaysia,2025-10-09,2025-10-12,26,13.0,False
+Record 0116,2025-08-16,Done,Employee 04,Company 011,GROUP TOUR,DOM,Meghalaya,2025-10-12,2025-10-15,22,,False
+Record 0117,2025-08-22,Lost,Employee 06,Company 142,FIT TOUR,INT,Thailand,2025-08-25,2025-08-31,1,1.0,False
+Record 0118,2025-08-23,Lost,Employee 04,Company 174,FIT TOUR,INT,Vietnam / Sri Lanka,2025-09-06,2025-09-11,4,2.0,False
+Record 0119,2025-08-25,Lost,Employee 06,Company 343,FIT TOUR,DOM,Hyderabad,2025-09-27,2025-09-29,2,1.0,False
+Record 0120,2025-08-25,Lost,Employee 06,Company 054,FIT TOUR,DOM,Goa,2025-10-18,2025-10-21,5,2.0,False
+Record 0121,2025-08-25,Lost,Employee 04,Company 162,FIT TOUR,INT,Dubai,2025-09-16,2025-09-20,3,,False
+Record 0122,2025-08-25,Lost,Employee 04,Company 141,FIT TOUR,INT,Vietnam,2025-09-28,2025-10-03,3,1.0,False
+Record 0123,2025-08-25,Lost,Employee 06,Company 003,GROUP TOUR,INT,Dubai / Singapore,2025-09-13,2025-09-14,50,25.0,False
+Record 0124,2025-08-29,Lost,Employee 04,,FIT TOUR,INT,Thailand,2025-09-21,2025-09-28,5,3.0,False
+Record 0125,2025-08-29,Lost,Employee 04,Company 320,GROUP TOUR,DOM,Hyderabad,2025-09-08,2025-09-08,15,,False
+Record 0126,2025-09-01,Lost,Employee 04,Company 251,GROUP TOUR,INT,Thailand,2025-09-15,2025-09-18,10,5.0,False
+Record 0127,2025-09-01,Done,Employee 04,Company 061,GROUP TOUR,INT,Thailand,2025-09-11,2025-09-14,20,10.0,False
+Record 0128,2025-09-01,Lost,Employee 04,Company 251,GROUP TOUR,INT,Thailand,,,60,30.0,False
+Record 0129,2025-09-01,Lost,Employee 04,Company 356,FIT TOUR,INT,Dubai,2025-10-02,2025-10-06,4,2.0,False
+Record 0130,2025-09-02,Done,Employee 04,Company 283,FIT TOUR,DOM,Kerala,2025-09-27,2025-10-01,6,3.0,False
+Record 0131,2025-09-03,Lost,Employee 07,Company 198,GROUP TOUR,INT,Thailand,2025-09-21,2025-09-25,50,25.0,False
+Record 0132,2025-09-03,Lost,Employee 07,Company 198,GROUP TOUR,INT,Vietnam,2025-11-06,2025-11-09,50,25.0,False
+Record 0133,2025-09-03,Lost,Employee 06,Company 219,GROUP TOUR,DOM,Goa / Kerala,2025-10-27,2025-10-29,50,25.0,False
+Record 0134,2025-09-03,Lost,Employee 04,Company 096,FIT TOUR,INT,Dubai,2025-12-10,2025-12-14,3,1.0,False
+Record 0135,2025-09-04,Lost,Employee 04,Company 130,FIT TOUR,INT,Thailand,2025-09-18,2025-09-22,5,2.0,False
+Record 0136,2025-09-08,Lost,Employee 06,Company 105,FIT TOUR,INT,Dubai,2025-11-04,2025-11-08,2,1.0,False
+Record 0137,2025-09-08,Done,Employee 04,Company 245,FIT TOUR,DOM,Kerala,2025-10-02,2025-10-05,4,2.0,False
+Record 0138,2025-09-09,Lost,Employee 03,Company 161,FIT TOUR,INT,Phuket & Krabi,2025-12-08,2025-12-13,3,1.0,False
+Record 0139,2025-09-10,Lost,Employee 06,Company 142,FIT TOUR,INT,Vietnam,2025-10-27,2025-10-31,6,3.0,False
+Record 0140,2025-09-11,Lost,Employee 04,Company 157,GROUP TOUR,INT,Thailand,,,17,9.0,False
+Record 0141,2025-09-16,Lost,Employee 04,Company 289,FIT TOUR,DOM,Kerala,2025-10-10,2025-10-13,8,3.0,False
+Record 0142,2025-10-16,Lost,Employee 04,Company 010,FIT TOUR,INT,Thailand,2025-10-27,2025-11-03,4,2.0,False
+Record 0143,2025-09-12,Lost,Employee 07,,GROUP TOUR,DOM,Goa,2025-10-07,2025-10-09,50,25.0,False
+Record 0144,2025-09-17,Lost,Employee 02,Company 261,FIT TOUR,INT,"Masai Mara, Kenya",2025-10-07,2025-10-09,3,1.0,False
+Record 0145,2025-09-18,Done,Employee 04,Company 011,GROUP TOUR,DOM,Goa,2025-10-12,2025-10-14,14,7.0,False
+Record 0146,2025-09-18,Done,Employee 04,Company 011,GROUP TOUR,DOM,Goa,2025-10-12,2025-10-14,26,13.0,False
+Record 0147,2025-09-18,Lost,Employee 04,Company 303,GROUP TOUR,INT,Dubai,2025-10-08,2025-10-12,45,22.0,False
+Record 0148,2025-09-18,Lost,Employee 04,Company 303,GROUP TOUR,DOM,Kerala,2025-10-10,2025-10-13,78,39.0,False
+Record 0149,2025-09-18,Lost,Employee 04,Company 303,GROUP TOUR,DOM,Cruise (Kerala To Mumbai),2025-10-07,2025-10-11,83,42.0,False
+Record 0150,2025-09-18,Done,Employee 04,Company 139,FIT TOUR,DOM,Kerla,2025-09-27,2025-09-28,4,1.0,False
+Record 0151,2025-09-19,Lost,Employee 04,,FIT TOUR,DOM,Golden Triangle,2025-10-23,2025-10-27,3,1.0,False
+Record 0152,2025-09-19,Lost,Employee 03,Company 326,FIT TOUR,DOM,Vizag & Araku Valley,2025-12-03,2025-12-06,8,4.0,False
+Record 0153,2025-09-19,Lost,Employee 04,Company 334,FIT TOUR,DOM,Kerala,2025-10-02,2025-10-05,6,2.0,False
+Record 0154,2025-09-19,Lost,Employee 04,Company 203,FIT TOUR,BOTH,Phuket & Krabi,,,4,2.0,False
+Record 0155,2025-09-22,Lost,Employee 02,Company 367,FIT TOUR,BOTH,Bangkok And Pattaya,2025-11-21,2025-11-25,6,3.0,False
+Record 0156,2025-09-22,Done,Employee 04,Company 212,FIT TOUR,INT,Dubai,2025-10-03,2025-10-06,4,2.0,False
+Record 0157,2025-09-22,Lost,Employee 02,Company 012,GROUP TOUR,BOTH,Thailand,2025-12-08,2025-12-14,40,20.0,False
+Record 0158,2025-09-23,Lost,Employee 02,Company 102,FIT TOUR,DOM,Mysore/Coorg,2025-09-27,2025-09-29,3,1.0,False
+Record 0159,2025-09-23,Lost,,Company 066,FIT TOUR,INT,Vietnam,2025-09-29,2025-10-03,3,1.0,False
+Record 0160,2025-09-23,Done,Employee 03,Company 053,FIT TOUR,INT,Thailand,2025-12-15,2025-12-21,5,3.0,False
+Record 0161,2025-09-23,Lost,Employee 04,Company 138,FIT TOUR,INT,Thailand,2025-10-02,2025-10-07,4,2.0,False
+Record 0162,2025-09-23,Lost,Employee 04,Company 138,FIT TOUR,INT,Thailand,2025-10-02,2025-10-06,4,2.0,False
+Record 0163,2025-09-23,Lost,Employee 07,Company 198,FIT TOUR,INT,Maldives,2025-11-01,2025-11-04,2,1.0,False
+Record 0164,2025-09-24,Lost,Employee 04,Company 122,FIT TOUR,DOM,"Goa, Gokarna & Murudeshwar",2025-10-15,2025-10-19,4,2.0,False
+Record 0165,2025-09-24,Lost,Employee 02,Company 012,GROUP TOUR,INT,Vietnam,2026-01-20,2026-01-23,10,5.0,False
+Record 0166,2025-09-26,Lost,Employee 04,Company 339,FIT TOUR,DOM,Hyderabad,2025-12-05,2025-12-07,7,0.0,False
+Record 0167,2025-09-26,Lost,Employee 02,Company 293,FIT TOUR,DOM,Dubai,2025-12-07,2025-12-14,3,1.0,False
+Record 0168,2025-09-29,Lost,Employee 02,Company 012,FIT TOUR,INT,Thailand,2025-10-24,2025-10-28,2,1.0,False
+Record 0169,2025-09-29,Lost,Employee 02,Company 012,FIT TOUR,INT,Vietnam,2025-10-24,2025-10-28,2,1.0,False
+Record 0170,2025-09-29,Done,Employee 04,Company 096,FIT TOUR,DOM,Kerala,2025-10-03,2025-10-06,2,1.0,False
+Record 0171,2025-09-29,Lost,Employee 04,Company 022,FIT TOUR,DOM,Andaman,2025-12-09,2025-12-13,4,2.0,False
+Record 0172,2025-09-29,Lost,Employee 04,Company 080,FIT TOUR,DOM,Kerala,,,,,False
+Record 0173,2025-09-30,Lost,Employee 04,Company 032,FIT TOUR,INT,Thailand,2025-11-19,2025-11-23,6,3.0,False
+Record 0174,2025-09-30,Lost,Employee 03,Company 070,FIT TOUR,INT,Kerala,2025-10-04,2025-10-07,12,6.0,False
+Record 0175,2025-10-03,Lost,Employee 02,Company 126,FIT TOUR,INT,Maldives,2025-11-15,2025-11-18,3,1.0,False
+Record 0176,2025-10-03,Lost,Employee 04,Company 338,FIT TOUR,DOM,North East,2025-12-24,2025-12-29,2,1.0,False
+Record 0177,2025-10-03,Done,Employee 05,Company 060,FIT TOUR,INT,Pattaya,2025-10-25,2025-10-29,4,2.0,False
+Record 0178,2025-10-04,Lost,Employee 02,Company 346,FIT TOUR,DOM,Goa,2025-12-11,2025-12-15,2,1.0,False
+Record 0179,2025-10-04,Lost,Employee 04,Company 228,GROUP TOUR,INT,Thailand,2025-12-09,2025-12-13,16,8.0,False
+Record 0180,2025-10-04,Done,Employee 04,Company 114,FIT TOUR,INT,Thailand / Dubai,2025-10-20,2025-10-24,4,2.0,False
+Record 0181,2025-10-04,Lost,Employee 02,Company 123,FIT TOUR,DOM,"Kerala, Manali & North East",2025-10-26,2025-10-30,4,2.0,False
+Record 0182,2025-10-06,Lost,Employee 05,Company 066,FIT TOUR,INT,Vietnam,2026-04-01,2026-04-10,6,3.0,False
+Record 0183,2025-10-06,Lost,Employee 02,Company 124,FIT TOUR,INT,Thailand,2025-10-16,2025-10-20,3,1.0,False
+Record 0184,2025-10-06,Lost,Employee 06,Company 258,FIT TOUR,DOM,Udaipur & Mount Abu / Kerala,2025-12-26,2025-12-30,4,2.0,False
+Record 0185,2025-10-06,Lost,Employee 04,Company 175,GROUP TOUR,INT,Thailand,2025-12-06,2025-12-10,20,10.0,False
+Record 0186,2025-10-07,Lost,Employee 02,Company 355,FIT TOUR,INT,New Zealand,2025-10-03,2025-10-09,1,1.0,False
+Record 0187,2025-10-07,Lost,Employee 04,Company 329,FIT TOUR,INT,Thailand,2025-12-24,2026-01-01,3,1.0,False
+Record 0188,2025-10-08,Lost,Employee 02,Company 079,FIT TOUR,INT,Vietnam/Thailand,2026-01-10,2026-01-15,5,2.0,False
+Record 0189,2025-10-08,Lost,Employee 02,Company 081,FIT TOUR,INT,Thailand,2025-10-27,2025-11-01,1,1.0,False
+Record 0190,2025-10-09,Lost,Employee 02,Company 155,FIT TOUR,INT,Singapore/Vietnam,2026-01-26,2026-01-30,2,1.0,False
+Record 0191,2025-10-09,Lost,Employee 04,Company 262,FIT TOUR,INT,Dubai,2025-10-26,2025-10-31,7,3.0,False
+Record 0192,2025-10-03,Lost,Employee 05,Company 066,FIT TOUR,INT,Thailand,2025-01-06,2025-01-13,2,1.0,False
+Record 0193,2025-10-10,Done,Employee 02,Company 149,FIT TOUR,DOM,Darjeeling,2025-11-08,2025-11-12,4,2.0,False
+Record 0194,2025-10-10,Lost,Employee 04,Company 249,FIT TOUR,INT,Thailand,2025-11-22,2025-11-27,7,2.0,False
+Record 0195,2025-10-10,Lost,Employee 04,Company 216,FIT TOUR,INT,Thailand,2025-12-07,2025-12-12,7,2.0,False
+Record 0196,2025-11-06,Lost,Employee 02,Company 288,FIT TOUR,INT,Thailand,2025-11-19,2025-11-23,6,3.0,False
+Record 0197,2025-10-11,Done,Employee 02,Company 152,FIT TOUR,INT,Thailand,2025-11-25,2025-11-29,4,2.0,False
+Record 0198,2025-10-11,Done,Employee 05,Company 183,FIT TOUR,DOM,Goa,2025-11-13,2025-11-16,2,1.0,False
+Record 0199,2025-10-11,Lost,Employee 05,Company 183,FIT TOUR,DOM,Goa,2025-10-22,2025-10-25,2,1.0,False
+Record 0200,2025-10-13,Done,Employee 05,Company 060,FIT TOUR,INT,Thailand,2025-11-03,2025-11-11,5,2.0,False
+Record 0201,2025-10-14,Lost,Employee 04,Company 340,GROUP TOUR,DOM,Goa,2025-10-25,2025-10-29,20,10.0,False
+Record 0202,2025-10-14,Done,Employee 05,Company 060,FIT TOUR,INT,Thailand,2025-11-25,2025-11-29,2,1.0,False
+Record 0203,2025-10-15,Lost,Employee 04,Company 064,FIT TOUR,INT,Europe,2025-11-03,2025-11-08,4,2.0,False
+Record 0204,2025-10-15,Lost,Employee 05,Company 066,FIT TOUR,INT,Thailand,2025-12-20,2025-12-28,4,2.0,False
+Record 0205,2025-10-14,Lost,Employee 04,Company 069,GROUP TOUR,DOM,"Uttar Pradesh
+(Varanasi, Prayagraj, Ayodhya, Gaya)",2026-02-01,2026-02-10,24,8.0,False
+Record 0206,2025-10-16,Lost,Employee 05,Company 183,FIT TOUR,DOM,Goa,2025-11-10,2025-11-14,2,1.0,False
+Record 0207,2025-10-16,Lost,Employee 06,Company 187,FIT TOUR,DOM,Goa,2025-10-20,2025-10-24,2,1.0,False
+Record 0208,2025-10-17,Done,Employee 04,Company 197,FIT TOUR,DOM,Golden Triangle,2025-10-18,2025-10-21,1,1.0,False
+Record 0209,2025-10-18,Lost,Employee 02,Company 013,FIT TOUR,DOM,Goa,2025-10-19,2025-10-22,5,2.0,False
+Record 0210,2025-10-19,Lost,Employee 04,,FIT TOUR,DOM,Andaman,2025-11-22,2025-11-26,2,1.0,False
+Record 0211,2025-10-22,Lost,Employee 04,Company 011,GROUP TOUR,DOM,Meghalaya/Kerala,2025-11-08,2025-11-11,30,15.0,False
+Record 0212,2025-10-22,Lost,Employee 04,Company 069,FIT TOUR,INT,Vietnam,2025-10-31,2025-11-06,2,1.0,False
+Record 0213,2025-10-22,Lost,Employee 02,Company 242,FIT TOUR,INT,Maldivies/Koh Tao,2025-10-31,2025-11-03,2,1.0,False
+Record 0214,2025-10-23,Done,Employee 04,Company 213,FIT TOUR,INT,Thailand,2025-11-02,2025-11-06,4,2.0,False
+Record 0215,2025-10-24,Lost,Employee 02,Company 327,FIT TOUR,INT,Japan,2025-11-14,2025-11-21,2,1.0,False
+Record 0216,2025-10-24,Done,Employee 07,Company 357,FIT TOUR,DOM,Delhi,2025-11-22,2025-11-23,4,2.0,False
+Record 0217,2025-10-25,Lost,Employee 04,Company 311,FIT TOUR,INT,Thailand,2025-11-01,2025-11-05,5,2.0,False
+Record 0218,2025-10-27,Done,Employee 04,Company 251,GROUP TOUR,INT,Thailand,2025-11-14,2025-11-19,14,7.0,False
+Record 0219,2025-10-27,Done,Employee 04,Company 004,GROUP TOUR,DOM,Goa,2025-11-09,2025-11-12,10,5.0,False
+Record 0220,2025-10-27,Lost,Employee 04,Company 212,FIT TOUR,INT,Thailand,2025-11-25,2025-11-29,6,3.0,False
+Record 0221,2025-10-27,Lost,Employee 04,Company 279,FIT TOUR,DOM,Kerala,2026-01-09,2026-01-12,5,2.0,False
+Record 0222,2025-10-27,Done,Employee 02,Company 101,FIT TOUR,DOM,Kerala,2025-11-16,2025-11-22,2,1.0,False
+Record 0223,2025-10-27,Lost,Employee 04,Company 316,GROUP TOUR,DOM,Goa,2025-12-12,2025-12-14,186,78.0,False
+Record 0224,2025-10-28,Lost,Employee 04,Company 316,GROUP TOUR,DOM,Mahabaleshwar,2025-11-14,2025-11-17,30,15.0,False
+Record 0225,2025-10-28,Lost,Employee 02,Company 021,GROUP TOUR,DOM,Goa,2025-11-10,2025-11-13,50,17.0,False
+Record 0226,2025-10-29,Lost,Employee 04,Company 147,FIT TOUR,DOM,Goa,2025-11-09,2025-11-12,8,4.0,False
+Record 0227,2025-10-29,Lost,Employee 04,Company 289,GROUP TOUR,DOM,Goa,2025-11-21,2025-11-23,200,100.0,False
+Record 0228,2025-10-29,Lost,Employee 03,Company 180,FIT TOUR,INT,Thailand,2025-12-15,2025-12-20,3,1.0,False
+Record 0229,2025-10-29,Lost,Employee 04,Company 245,FIT TOUR,INT,Thailand,2025-11-11,2025-11-15,4,2.0,False
+Record 0230,2025-10-29,Lost,Employee 04,,FIT TOUR,INT,Thailand,2025-11-08,2025-11-12,5,2.0,False
+Record 0231,2025-10-30,Lost,Employee 07,,FIT TOUR,DOM,Thailand,2025-11-21,2025-11-25,4,2.0,False
+Record 0232,2025-10-30,Lost,Employee 05,Company 066,FIT TOUR,INT,Vietnam,2025-12-25,2026-01-02,2,1.0,False
+Record 0233,2025-10-30,Lost,Employee 05,Company 066,FIT TOUR,INT,Singapore,2026-02-02,2026-02-06,5,2.0,False
+Record 0234,2025-10-30,Lost,Employee 04,Company 251,FIT TOUR,INT,Bangkok+Phuket / Vietnam / Bali,2025-01-10,2025-01-15,7,3.0,False
+Record 0235,2025-10-30,Lost,Employee 05,Company 183,GROUP TOUR,DOM,Goa,2025-11-15,2025-11-18,15,7.0,False
+Record 0236,2025-10-30,Lost,Employee 04,Company 011,FIT TOUR,DOM,Delhi & Agra,2025-11-03,2025-11-05,10,5.0,False
+Record 0237,2025-10-30,Lost,Employee 04,Company 316,GROUP TOUR,INT,Thailand,2025-11-14,2025-11-17,100,50.0,False
+Record 0238,2025-10-31,Lost,Employee 04,,GROUP TOUR,INT,Newzealand,2026-02-23,2025-03-02,40,20.0,True
+Record 0239,2025-10-31,Lost,Employee 04,Company 054,FIT TOUR,DOM,Goa,2025-12-11,2025-12-15,7,3.0,False
+Record 0240,2025-10-31,Done,Employee 04,Company 029,FIT TOUR,DOM,Goa,2025-11-08,2025-11-10,9,1.0,False
+Record 0241,2025-10-31,Done,Employee 04,Company 029,GROUP TOUR,DOM,Goa,2025-11-10,2025-11-13,14,5.0,False
+Record 0242,2025-11-03,Lost,Employee 05,Company 066,FIT TOUR,INT,Vietnam,2025-12-29,2026-01-06,4,1.0,False
+Record 0243,2025-11-04,Lost,Employee 04,Company 167,GROUP TOUR,DOM,Gangtok,2025-12-18,2025-12-22,19,10.0,False
+Record 0244,2025-11-04,Lost,Employee 04,Company 157,FIT TOUR,INT,Thailand,2025-11-30,2025-12-05,4,2.0,False
+Record 0245,2025-11-04,Lost,Employee 04,Company 011,GROUP TOUR,DOM,"Delhi, Jaipur & Agra",2025-12-04,2025-12-07,17,17.0,False
+Record 0246,2025-11-04,Lost,Employee 05,Company 183,FIT TOUR,DOM,Goa,2025-12-30,2026-01-02,2,1.0,False
+Record 0247,2025-11-05,Lost,Employee 05,Company 060,FIT TOUR,INT,Thailand,2026-01-25,2026-01-31,3,1.0,False
+Record 0248,2025-11-05,Lost,Employee 04,Company 157,FIT TOUR,INT,Thailand,2025-11-09,2025-11-13,2,1.0,False
+Record 0249,2025-11-06,Lost,Employee 05,Company 113,GROUP TOUR,INT,Thailand,2026-11-22,2025-11-25,40,20.0,True
+Record 0250,2025-11-10,Lost,Employee 02,Company 144,GROUP TOUR,INT,Thailand,2025-11-23,2025-11-27,15,8.0,False
+Record 0251,2025-11-10,Lost,Employee 02,Company 213,FIT TOUR,BOTH,Srilanka/Rajasthan,2025-12-01,2025-12-05,6,3.0,False
+Record 0252,2025-11-10,Lost,Employee 04,Company 303,GROUP TOUR,INT,Malaysia,2025-12-02,2025-12-05,40,20.0,False
+Record 0253,2025-11-11,Lost,Employee 04,Company 054,FIT TOUR,DOM,Goa,2025-12-25,2025-12-30,2,1.0,False
+Record 0254,2025-11-11,Lost,Employee 02,Company 259,FIT TOUR,DOM,Kerala,2025-11-22,2025-11-24,4,2.0,False
+Record 0255,2025-11-11,Done,Employee 03,Company 258,FIT TOUR,DOM,Goa,2025-11-13,2025-11-18,2,1.0,False
+Record 0256,2025-11-13,Lost,Employee 02,Company 107,FIT TOUR,DOM,Jaisalmer,2025-11-17,2025-11-20,2,1.0,False
+Record 0257,2025-11-13,Lost,Employee 04,Company 212,FIT TOUR,DOM,Dubai,2026-02-16,2026-02-20,4,2.0,False
+Record 0258,2025-11-13,Lost,Employee 04,Company 011,GROUP TOUR,DOM,Delhi & Agra,2025-12-09,2025-12-12,16,15.0,False
+Record 0259,2025-11-14,Done,Employee 04,Company 285,GROUP TOUR,INT,Pattaya,2025-12-03,2025-12-05,11,5.0,False
+Record 0260,2025-11-15,Lost,Employee 04,Company 300,FIT TOUR,INT,Nepal,2025-12-10,2025-12-14,10,5.0,False
+Record 0261,2025-11-15,Done,Employee 04,Company 067,GROUP TOUR,DOM,Goa,2025-12-04,2025-12-07,40,20.0,False
+Record 0262,2025-11-17,Lost,Employee 04,Company 365,FIT TOUR,INT,Thailand,2025-12-14,2025-12-18,3,3.0,False
+Record 0263,2025-11-17,Lost,Employee 03,,FIT TOUR,INT,Sri Lanka,2025-12-21,2025-12-25,5,2.0,False
+Record 0264,2025-12-17,Lost,Employee 04,Company 011,GROUP TOUR,INT,Dehradun,2025-12-13,2025-12-16,60,30.0,False
+Record 0265,2025-11-17,Done,Employee 02,Company 173,FIT TOUR,INT,Kerala,2025-11-18,2025-11-21,2,1.0,False
+Record 0266,2025-11-18,Done,Employee 04,Company 264,GROUP TOUR,DOM,Kerala / Karnataka,2026-01-20,2026-01-24,10,5.0,False
+Record 0267,2025-11-18,Lost,Employee 04,Company 145,GROUP TOUR,INT,Phuket &Krabi,2025-11-21,2025-11-25,12,6.0,False
+Record 0268,2025-11-18,Lost,Employee 04,Company 085,FIT TOUR,INT,Dubai,2025-11-25,2025-11-29,4,2.0,False
+Record 0269,2025-11-19,Lost,Employee 02,Company 169,GROUP TOUR,DOM,Manali,2025-11-21,2025-11-26,10,3.0,False
+Record 0270,2025-11-19,Lost,Employee 04,Company 098,FIT TOUR,INT,Dubai,2025-12-11,2025-12-16,3,1.0,False
+Record 0271,2025-11-19,Lost,Employee 04,Company 142,FIT TOUR,DOM,Himachal,2025-12-01,2025-12-06,2,1.0,False
+Record 0272,2025-11-19,Lost,Employee 04,Company 285,GROUP TOUR,INT,Thailand,2025-12-07,2025-12-11,40,20.0,False
+Record 0273,2025-11-19,Lost,Employee 04,Company 285,GROUP TOUR,INT,Bali,2025-12-10,2025-12-14,30,15.0,False
+Record 0274,2025-11-20,Lost,Employee 02,,FIT TOUR,DOM,Kashmir,2025-12-06,2025-12-11,7,2.0,False
+Record 0275,2025-11-20,Done,Employee 04,Company 011,FIT TOUR,DOM,Delhi & Agra,2025-11-30,2025-12-01,2,1.0,False
+Record 0276,2025-11-21,Done,Employee 05,Company 060,FIT TOUR,INT,Thailand,2026-01-19,2026-01-23,7,3.0,False
+Record 0277,2025-11-22,Lost,Employee 04,Company 251,GROUP TOUR,DOM,Goa / Araku,2025-12-02,2025-12-04,10,5.0,False
+Record 0278,2025-11-22,Lost,Employee 02,Company 144,FIT TOUR,INT,Thailand,2025-12-09,2025-12-14,2,1.0,False
+Record 0279,2025-11-22,Lost,Employee 05,Company 060,FIT TOUR,INT,Bali,2026-02-04,2026-02-09,6,2.0,False
+Record 0280,2025-11-22,Lost,Employee 06,Company 267,FIT TOUR,DOM,Karnataka,2025-12-04,2025-12-07,6,3.0,False
+Record 0281,2025-11-22,Lost,Employee 03,Company 270,FIT TOUR,DOM,Goa,2025-12-25,2025-12-29,3,1.0,False
+Record 0282,2025-11-22,Lost,Employee 05,Company 362,FIT TOUR,DOM,Goa,2026-01-17,2026-01-20,2,1.0,False
+Record 0283,2025-11-23,Lost,Employee 05,Company 362,FIT TOUR,DOM,Goa,2025-12-07,2025-12-11,4,1.0,False
+Record 0284,2025-11-25,Lost,Employee 04,,FIT TOUR,DOM,Goa,2025-12-04,2025-12-07,2,1.0,False
+Record 0285,2025-11-25,Lost,Employee 04,,FIT TOUR,DOM,Kerala / Kashmir,2025-12-11,2025-12-15,2,1.0,False
+Record 0286,2025-11-26,Done,Employee 04,Company 043,FIT TOUR,DOM,Coorg/ Chikmangalore,2025-11-30,2025-12-04,3,2.0,False
+Record 0287,2025-11-26,Lost,Employee 04,Company 248,FIT TOUR,INT,Dubai,2025-12-22,2025-12-27,5,2.0,False
+Record 0288,2025-11-26,Lost,Employee 03,Company 351,FIT TOUR,INT,Dubai,2025-12-05,2025-12-10,2,1.0,False
+Record 0289,2025-11-27,Done,Employee 02,Company 032,FIT TOUR,INT,Thailand,2025-12-07,2025-12-11,4,1.0,False
+Record 0290,2025-11-27,Done,Employee 04,Company 132,FIT TOUR,INT,Pondicherry,2025-12-21,2025-12-27,2,1.0,False
+Record 0291,2025-11-28,Done,Employee 04,,FIT TOUR,DOM,Kerala,2025-12-02,2025-12-06,2,1.0,False
+Record 0292,2025-11-29,Lost,Employee 07,Company 359,FIT TOUR,DOM,Andaman/ Rajasthan,2025-12-28,2026-01-02,6,3.0,False
+Record 0293,2025-11-29,Lost,Employee 02,Company 254,FIT TOUR,DOM,Himachal,2025-12-11,2025-12-16,4,1.0,False
+Record 0294,2025-11-30,Done,Employee 02,Company 079,FIT TOUR,DOM,Kashmir,2025-12-04,2025-12-08,2,1.0,False
+Record 0295,2025-12-02,Lost,Employee 03,Company 312,FIT TOUR,DOM,Thailand,2026-02-23,2026-02-27,8,4.0,False
+Record 0296,2025-12-03,Lost,Employee 04,Company 128,FIT TOUR,DOM,Pondicherry,2025-12-25,2025-12-28,8,4.0,False
+Record 0297,2025-12-03,Lost,Employee 04,Company 227,FIT TOUR,INT,Phuket,2026-02-13,2026-02-17,9,3.0,False
+Record 0298,2025-12-03,Lost,Employee 04,Company 256,FIT TOUR,DOM,Sikkim & Darjeeling,2025-12-13,2025-12-17,2,1.0,False
+Record 0299,2025-12-03,Done,Employee 04,Company 212,FIT TOUR,INT,Dubai,2026-02-02,2026-02-06,4,1.0,False
+Record 0300,2025-12-04,Done,Employee 02,Company 193,FIT TOUR,INT,Kashmir,2025-12-22,2025-12-26,12,6.0,False
+Record 0301,2025-12-04,Lost,Employee 04,,FIT TOUR,INT,Thailand,2025-12-09,2025-12-12,8,4.0,False
+Record 0302,2025-12-04,Lost,Employee 02,Company 243,FIT TOUR,INT,"Meghalaya / 
+Dandeli - Murudeshwar - Gokarna",2026-01-11,2026-01-14,2,1.0,False
+Record 0303,2025-12-05,Done,Employee 04,Company 244,FIT TOUR,DOM,Uttar Pradesh & Delhi,2025-12-21,2025-12-30,6,3.0,False
+Record 0304,2025-12-06,Lost,Employee 05,Company 060,FIT TOUR,INT,Thailand,2026-02-03,2026-02-11,10,5.0,False
+Record 0305,2025-12-08,Done,Employee 04,Company 029,FIT TOUR,DOM,Goa,2025-12-30,2026-01-03,4,2.0,False
+Record 0306,2025-12-08,Lost,Employee 03,Company 347,FIT TOUR,DOM,Himachal,2025-12-18,2025-12-21,2,1.0,False
+Record 0307,2025-12-08,Done,Employee 04,Company 011,GROUP TOUR,DOM,Meghalaya,2026-02-14,2026-02-17,30,15.0,False
+Record 0308,2025-12-08,Done,Employee 04,Company 011,GROUP TOUR,DOM,Meghalaya,2026-02-27,2026-03-02,30,15.0,False
+Record 0309,2025-12-08,Done,Employee 04,Company 011,GROUP TOUR,DOM,Goa,2026-02-14,2026-02-16,30,15.0,False
+Record 0310,2025-12-08,Lost,Employee 04,Company 277,GROUP TOUR,DOM,Goa,2026-01-06,2026-01-08,43,15.0,False
+Record 0311,2025-12-09,Lost,Employee 04,Company 251,GROUP TOUR,INT,Thailand,2025-12-22,2025-12-25,20,10.0,False
+Record 0312,2025-12-09,Lost,Employee 04,Company 069,FIT TOUR,INT,Singapore & Malaysia,2025-12-27,2026-01-06,5,2.0,False
+Record 0313,2025-12-09,Lost,Employee 04,Company 069,FIT TOUR,INT,Dubai & Abu Dhabi,2026-03-04,2026-03-09,2,1.0,False
+Record 0314,2025-12-09,Lost,Employee 04,Company 285,GROUP TOUR,INT,Pattaya,2025-12-22,2025-12-25,40,20.0,False
+Record 0315,2025-12-10,Confirmed,Employee 04,Company 190,FIT TOUR,INT,Singapore / Malayasia,2026-03-27,2026-04-04,4,1.0,False
+Record 0316,2025-12-10,Lost,Employee 04,Company 062,HOTEL/RESORT,DOM,Goa,,,10,3.0,False
+Record 0317,2025-12-10,Lost,Employee 04,Company 318,FIT TOUR,DOM,Kerala,2026-01-20,2026-01-24,2,1.0,False
+Record 0318,2025-12-10,Lost,Employee 09,Company 217,FIT TOUR,INT,Dubai,2026-01-16,2026-01-20,2,1.0,False
+Record 0319,2025-12-10,Lost,Employee 04,Company 251,GROUP TOUR,INT,Sri Lanka,2026-01-19,2026-01-23,30,20.0,False
+Record 0320,2025-12-11,Lost,Employee 04,Company 109,GROUP TOUR,INT,Thailand,2026-03-16,2026-03-20,20,10.0,False
+Record 0321,2025-12-12,Done,Employee 04,Company 292,GROUP TOUR,INT,Pattaya,2025-12-17,2025-12-20,10,5.0,False
+Record 0322,2025-12-13,On Hold,Employee 04,Company 292,GROUP TOUR,INT,Dubai,2026-01-23,2026-01-27,10,4.0,False
+Record 0323,2025-12-15,Lost,Employee 09,Company 058,FIT TOUR,INT,Bangkok & Pattaya,2026-04-06,2026-04-10,4,1.0,False
+Record 0324,2025-12-15,Lost,Employee 09,Company 046,FIT TOUR,INT,Bangkok & Pattaya,2026-01-12,2026-01-16,6,3.0,False
+Record 0325,2025-12-16,Done,Employee 04,Company 271,FIT TOUR,DOM,Kerala,2025-12-19,2025-12-22,9,3.0,False
+Record 0326,2025-12-16,Lost,Employee 04,Company 212,FIT TOUR,INT,Pattaya,2025-12-20,2025-12-24,4,2.0,False
+Record 0327,2025-12-16,Lost,Employee 09,Company 358,FIT TOUR,DOM,Kerala,2026-01-11,2026-01-16,2,1.0,False
+Record 0328,2025-12-16,Lost,Employee 09,Company 213,FIT TOUR,INT,Bangkok & Pattaya,2026-01-19,2026-01-24,3,1.0,False
+Record 0329,2025-12-16,Lost,Employee 02,Company 112,GROUP TOUR,DOM,Kerala,2026-01-19,2026-01-22,20,6.0,False
+Record 0330,2025-12-16,Lost,Employee 04,Company 109,GROUP TOUR,INT,Dubai,2026-01-20,2026-01-25,25,12.0,False
+Record 0331,2025-12-17,Lost,Employee 02,Company 345,FIT TOUR,INT,Thailand,2026-02-22,2026-02-27,4,2.0,False
+Record 0332,2025-12-17,Lost,Employee 02,Company 304,FIT TOUR,INT,Vietnam Or Dubai,2026-01-25,2026-01-29,10,5.0,False
+Record 0333,2025-12-19,Lost,Employee 02,Company 176,FIT TOUR,INT,Bangkok & Pattaya,2025-12-29,2026-01-02,4,2.0,False
+Record 0334,2025-12-19,Lost,Employee 04,Company 221,GROUP TOUR,INT,Bangkok & Pattaya,2026-01-16,2026-01-19,75,38.0,False
+Record 0335,2025-12-19,Lost,Employee 04,Company 045,FIT TOUR,INT,Dubai,2026-01-05,2026-01-10,5,2.0,False
+Record 0336,2025-12-20,Lost,Employee 04,Company 060,FIT TOUR,INT,Bali,2025-01-20,2026-01-25,2,1.0,False
+Record 0337,2025-12-21,Lost,Employee 04,Company 148,FIT TOUR,DOM,Meghalaya,2025-12-25,2025-12-28,6,2.0,False
+Record 0338,2025-12-22,Lost,Employee 04,Company 212,FIT TOUR,INT,Bangkok & Pattaya,2025-01-23,2026-01-26,4,2.0,False
+Record 0339,2025-12-23,Lost,Employee 02,Company 213,FIT TOUR,DOM,Jaisalmer,2025-12-29,2026-01-03,5,2.0,False
+Record 0340,2025-12-23,Lost,Employee 04,Company 129,FIT TOUR,INT,Dubai,2026-01-23,2026-01-28,2,1.0,False
+Record 0341,2025-12-23,Lost,Employee 04,Company 069,FIT TOUR,DOM,North East,2026-01-01,2026-01-07,7,3.0,False
+Record 0342,2025-12-27,Lost,Employee 02,Company 229,GROUP TOUR,DOM,North East,2026-01-18,2026-01-23,10,4.0,False
+Record 0343,2025-12-27,Done,Employee 02,Company 032,FIT TOUR,INT,Scotland,2026-02-28,2026-03-10,4,2.0,False
+Record 0344,2025-12-29,Done,Employee 03,Company 299,FIT TOUR,DOM,Goa,2026-01-07,2026-01-10,2,1.0,False
+Record 0345,2025-12-29,Lost,Employee 03,Company 045,FIT TOUR,DOM,Goa,2026-02-24,2026-02-27,2,1.0,False
+Record 0346,2025-12-29,Lost,Employee 04,Company 329,FIT TOUR,DOM,Goa,2026-01-22,2026-01-25,3,1.0,False
+Record 0347,2025-12-29,Lost,Employee 04,Company 196,GROUP TOUR,DOM,Thailand,2026-01-02,2026-01-05,11,5.0,False
+Record 0348,2025-12-30,Done,Employee 04,Company 227,FIT TOUR,INT,Thailand,2026-02-11,2026-02-15,4,2.0,False
+Record 0349,2025-12-29,Done,Employee 04,Company 297,FIT TOUR,INT,Dubai,2026-01-11,2026-01-15,4,2.0,False
+Record 0350,2026-01-02,Done,Employee 04,Company 303,GROUP TOUR,DOM,Kerala,2026-01-13,2026-01-16,45,23.0,False
+Record 0351,2026-01-05,Lost,Employee 02,Company 111,FIT TOUR,DOM,Kerala,2026-02-21,2026-02-24,4,1.0,False
+Record 0352,2026-01-06,Done,Employee 03,,FIT TOUR,DOM,Delhi,2026-01-13,2026-01-14,,,False
+Record 0353,2026-01-06,Lost,Employee 09,Company 237,GROUP TOUR,INT,Thailand,2026-02-23,2026-03-02,18,9.0,False
+Record 0354,2026-01-07,Done,Employee 03,Company 088,FIT TOUR,DOM,Amritsar,2026-01-17,2026-01-20,2,1.0,False
+Record 0355,2026-01-08,Lost,Employee 03,Company 076,FIT TOUR,DOM,Mumbai,2026-02-08,2026-02-11,4,2.0,False
+Record 0356,2026-01-09,Lost,Employee 07,Company 035,FIT TOUR,INT,Thailand,2026-03-07,2026-03-14,3,1.0,False
+Record 0357,2026-01-09,Lost,Employee 04,,FIT TOUR,INT,Thailand,2026-01-20,2026-01-23,2,1.0,False
+Record 0358,2026-01-12,Done,Employee 03,Company 088,FIT TOUR,DOM,Mumbai,2026-01-15,2026-01-16,2,1.0,False
+Record 0359,2026-01-12,Done,Employee 03,Company 088,FIT TOUR,DOM,Amritsar,2026-02-17,2026-02-20,2,1.0,False
+Record 0360,2026-01-12,Lost,Employee 04,Company 179,FIT TOUR,DOM,Udaipur,2026-01-21,2026-01-24,,,False
+Record 0361,2026-01-13,Lost,Employee 04,,FIT TOUR,INT,Thailand,2026-02-08,2026-02-13,,,False
+Record 0362,2026-01-13,Lost,Employee 04,Company 232,FIT TOUR,INT,Thailand,2026-06-02,2026-06-06,4,2.0,False
+Record 0363,2026-01-13,On Hold,Employee 04,Company 232,GROUP TOUR,INT,Thailand,2026-02-12,2026-02-16,12,6.0,False
+Record 0364,2026-01-13,Lost,Employee 04,Company 011,FIT TOUR,DOM,Udaipur,2026-01-30,2026-02-02,14,8.0,False
+Record 0365,2026-01-16,Active,Employee 03,,FIT TOUR,DOM,Goa,2026-02-28,2026-03-05,6,3.0,False
+Record 0366,2026-01-19,Lost,Employee 04,Company 188,FIT TOUR,INT,Dubai,2026-01-28,2026-02-02,2,1.0,False
+Record 0367,2026-01-20,Lost,Employee 04,Company 103,GROUP TOUR,INT,Phuket,2026-04-09,2026-04-14,10,5.0,False
+Record 0368,2026-01-20,Done,Employee 04,Company 014,FIT TOUR,DOM,Goa,2026-02-28,2026-03-05,6,3.0,False
+Record 0369,2026-01-22,Lost,Employee 02,Company 120,GROUP TOUR,DOM,Goa,2026-02-19,2026-02-22,36,20.0,False
+Record 0370,2026-01-23,Lost,Employee 09,Company 341,FIT TOUR,DOM,Goa,2026-02-14,2026-02-16,2,1.0,False
+Record 0371,2026-01-24,Lost,Employee 09,Company 073,GROUP TOUR,DOM,Goa,2026-03-28,2026-03-31,50,25.0,False
+Record 0372,2026-01-24,Confirmed,Employee 04,Company 287,GROUP TOUR,INT,Thailand,2026-02-14,2026-02-17,15,8.0,False
+Record 0373,2026-01-27,Lost,Employee 02,Company 342,FIT TOUR,INT,Thailand,2026-02-14,2026-02-18,2,1.0,False
+Record 0374,2026-01-27,Lost,,Company 298,FIT TOUR,BOTH,Andaman/ Phuket & Krabi,2026-04-11,2026-04-15,4,2.0,False
+Record 0375,2026-01-27,Done,Employee 04,Company 137,GROUP TOUR,DOM,Goa,2026-02-13,2026-02-16,26,13.0,False
+Record 0376,2026-01-27,Lost,Employee 04,Company 331,GROUP TOUR,INT,Vietnam,2026-04-10,2026-04-14,10,3.0,False
+Record 0377,2026-01-28,Lost,Employee 04,Company 042,GROUP TOUR,INT,Phuket,2026-02-21,2026-02-24,40,20.0,False
+Record 0378,2026-01-28,Done,Employee 04,,FIT TOUR,DOM,Kerala,2026-03-02,2026-03-07,4,2.0,False
+Record 0379,2026-01-29,Lost,Employee 09,Company 207,FIT TOUR,INT,Pattaya & Bangkok,2026-03-04,2026-03-07,2,1.0,False
+Record 0380,2026-01-30,Lost,Employee 07,Company 083,FIT TOUR,INT,Phuket & Krabi,2026-02-03,2026-02-07,2,1.0,False
+Record 0381,2026-01-30,Lost,Employee 02,Company 191,GROUP TOUR,DOM,Goa,2026-02-10,2026-02-13,11,6.0,False
+Record 0382,2026-02-03,Lost,Employee 02,Company 152,FIT TOUR,DOM,Kashmir,2026-02-18,2026-02-22,6,3.0,False
+Record 0383,2026-02-03,Done,Employee 04,Company 011,GROUP TOUR,DOM,Delhi,2026-02-13,2026-02-16,,,False
+Record 0384,2026-02-04,Lost,Employee 04,,FIT TOUR,INT,Singapore/ Malaysia,2026-02-05,2026-03-11,2,1.0,False
+Record 0385,2026-02-06,Lost,Employee 02,Company 366,FIT TOUR,DOM,Manali,2026-02-15,2026-02-18,2,1.0,False
+Record 0386,2026-02-06,Done,Employee 04,Company 011,GROUP TOUR,DOM,Agra / Delhi,2026-02-13,2026-02-16,13,13.0,False
+Record 0387,2026-02-07,Lost,Employee 04,,GROUP TOUR,DOM,Hyderabad,2026-04-19,2026-04-22,26,9.0,False
+Record 0388,2026-02-07,Done,Employee 04,Company 011,GROUP TOUR,DOM,Agra/Delhi,2026-02-19,2026-02-21,13,13.0,False
+Record 0389,2026-02-07,Done,Employee 03,Company 115,FIT TOUR,DOM,Goa,2026-02-28,2026-03-02,5,2.0,False
+Record 0390,2026-02-09,Active,Employee 04,Company 182,FIT TOUR,INT,Thailand,2026-03-27,2026-03-30,5,2.0,False
+Record 0391,2026-02-09,Lost,Employee 04,,GROUP TOUR,DOM,Vizag,2026-02-14,2026-02-16,32,16.0,False
+Record 0392,2026-02-09,Lost,Employee 09,Company 117,GROUP TOUR,INT,Thailand,2026-02-22,2026-02-26,20,10.0,False
+Record 0393,2026-02-09,Done,Employee 03,Company 272,FIT TOUR,DOM,Golden T,2026-02-17,2026-02-20,2,1.0,False
+Record 0394,2026-02-09,Done,Employee 03,Company 001,FIT TOUR,DOM,Golden T,2026-05-13,2026-05-16,2,1.0,False
+Record 0395,2026-02-10,Lost,Employee 04,Company 011,FIT TOUR,BOTH,Golden T,2026-03-02,2026-03-03,7,5.0,False
+Record 0396,2026-02-11,Lost,Employee 04,Company 275,GROUP TOUR,DOM,Goa,2026-03-29,2026-03-31,150,75.0,False
+Record 0397,2026-02-11,Done,Employee 03,Company 050,FIT TOUR,DOM,Goa,2026-03-24,2026-03-28,2,1.0,False
+Record 0398,2026-02-12,Lost,Employee 09,Company 146,FIT TOUR,INT,Malaysia,2026-03-09,2026-03-12,2,1.0,False
+Record 0399,2026-02-13,Lost,Employee 09,Company 206,GROUP TOUR,DOM,Goa,2026-03-25,2026-03-27,14,7.0,False
+Record 0400,2026-02-17,Done,Employee 09,Company 044,FIT TOUR,DOM,Mathura,2026-06-05,2026-06-08,4,2.0,False
+Record 0401,2026-02-18,Lost,Employee 07,Company 357,GROUP TOUR,DOM,Murudeswar/Gokarna/Goa,2026-03-12,2026-03-15,10,4.0,False
+Record 0402,2026-02-18,Lost,Employee 03,Company 268,GROUP TOUR,DOM,Goa,,,,10.0,False
+Record 0403,2026-02-20,Active,Employee 04,Company 011,FIT TOUR,INT,Singapore/ Malaysia,2026-03-24,2026-03-29,4,2.0,False
+Record 0404,2026-02-21,Lost,Employee 03,Company 218,GROUP TOUR,DOM,Goa,2026-03-20,2026-03-23,20,10.0,False
+Record 0405,2026-02-21,Done,Employee 04,Company 168,GROUP TOUR,DOM,Goa,2026-03-09,2026-03-12,90,45.0,False
+Record 0406,2026-02-21,Lost,Employee 04,,FIT TOUR,INT,Dubai,2026-03-02,2026-03-07,2,1.0,False
+Record 0407,2026-02-22,Active,Employee 03,Company 007,FIT TOUR,INT,Thailand,,,8,4.0,False
+Record 0408,2026-02-23,Lost,Employee 03,Company 002,FIT TOUR,DOM,Goa,2026-03-26,2026-03-29,7,2.0,False
+Record 0409,2026-02-23,Done,Employee 09,Company 097,FIT TOUR,DOM,Tamilnadu/ Kerala,2026-04-06,2026-04-13,2,1.0,False
+Record 0410,2026-02-23,Lost,Employee 04,Company 090,FIT TOUR,DOM,Goa,2026-03-12,2026-03-14,4,2.0,False
+Record 0411,2026-02-23,Lost,Employee 03,Company 332,FIT TOUR,DOM,Goa,2026-03-17,2026-03-20,2,1.0,False
+Record 0412,2026-02-24,Lost,Employee 09,Company 037,FIT TOUR,INT,Vietnam,2026-03-31,,3,1.0,False
+Record 0413,2026-02-24,On Hold,Employee 04,Company 030,GROUP TOUR,BOTH,Costa Richa,2026-03-05,2026-03-08,11,11.0,False
+Record 0414,2026-02-24,Done,Employee 04,Company 030,GROUP TOUR,BOTH,Colambia,2026-03-04,2026-03-07,11,11.0,False
+Record 0415,2026-02-25,Active,Employee 03,Company 177,FIT TOUR,INT,Malaysia,2026-04-15,2026-04-19,4,2.0,False
+Record 0416,2026-02-24,Lost,Employee 03,Company 047,FIT TOUR,INT,Goa,2026-03-04,2026-03-08,4,2.0,False
+Record 0417,2026-02-24,Lost,Employee 02,Company 038,FIT TOUR,INT,Phuket & Krabi,2026-03-23,2026-03-27,2,1.0,False
+Record 0418,2026-02-26,On Hold,Employee 04,Company 238,FIT TOUR,BOTH,Varanasi And Ayodhya,2026-03-07,2026-03-10,5,5.0,False
+Record 0419,2026-02-28,Done,Employee 03,Company 088,FIT TOUR,DOM,Agra / Delhi / Jaipur,2026-03-02,2026-03-06,4,2.0,False
+Record 0420,2026-03-06,Lost,Employee 03,Company 070,GROUP TOUR,DOM,Goa,2026-04-09,2026-03-12,16,8.0,True
+Record 0421,2026-03-09,Lost,Employee 03,Company 328,FIT TOUR,DOM,Goa,2026-03-16,2026-03-20,2,1.0,False
+Record 0422,2026-03-09,Done,Employee 09,Company 172,FIT TOUR,DOM,Coorg/ Bandipur,2026-03-14,2026-03-16,4,2.0,False
+Record 0423,2026-03-09,Active,Employee 03,Company 234,FIT TOUR,INT,Bali,2026-03-25,2026-05-30,4,2.0,False
+Record 0424,2026-03-10,Active,Employee 04,Company 030,GROUP TOUR,DOM,Srinagar,2026-04-25,2026-04-27,30,16.0,False
+Record 0425,2026-03-11,Done,Employee 03,Company 183,FIT TOUR,DOM,Goa,2026-04-03,2026-04-07,4,1.0,False
+Record 0426,2026-03-10,Active,Employee 04,Company 030,GROUP TOUR,DOM,Srinagar,2026-04-25,2026-04-27,30,16.0,False
+Record 0427,2026-03-13,Active,Employee 03,Company 352,FIT TOUR,INT,Malaysia,,,8,4.0,False
+Record 0428,2026-03-14,On Hold,Employee 09,Company 305,FIT TOUR,INT,Thailand,2026-07-14,2026-07-18,3,1.0,False
+Record 0429,2026-03-14,Lost,Employee 09,Company 324,GROUP TOUR,DOM,Goa,2026-04-10,2026-04-12,10,5.0,False
+Record 0430,2026-03-16,Active,Employee 03,Company 082,FIT TOUR,DOM,Goa,2026-03-17,2026-03-21,4,2.0,False
+Record 0431,2026-03-16,Done,Employee 04,Company 238,GROUP TOUR,BOTH,Goa,,,,,False
+Record 0432,2026-03-16,Active,Employee 04,Company 071,GROUP TOUR,DOM,Gokarna,2026-04-04,2026-04-06,40,20.0,False
+Record 0433,2026-03-17,Lost,Employee 09,Company 195,,,,,,,,False
+Record 0434,2026-03-17,Active,Employee 03,Company 072,FIT TOUR,DOM,Shimla/Kashmir,2026-04-21,2026-04-26,12,6.0,False
+Record 0435,2026-03-20,Lost,Employee 09,Company 092,FIT TOUR,BOTH,Kashmir/Bali,2026-04-26,2026-04-30,2,1.0,False
+Record 0436,2026-03-20,Active,Employee 03,,FIT TOUR,INT,Vietnam,2026-05-16,2026-05-20,2,1.0,False
+Record 0437,2026-03-21,Lost,Employee 09,Company 322,GROUP TOUR,INT,Bali,2026-04-05,2026-04-08,20,10.0,False
+Record 0438,2026-03-21,Confirmed,Employee 03,Company 023,GROUP TOUR,INT,Srilanka,2025-07-03,2026-07-10,15,8.0,False
+Record 0439,2026-03-21,Active,Employee 03,,FIT TOUR,DOM,Goa,2026-04-05,2026-04-09,8,3.0,False
+Record 0440,2026-03-21,Lost,Employee 09,Company 152,FIT TOUR,INT,Vietnam,2026-04-15,2026-04-23,8,3.0,False
+Record 0441,2026-03-21,Confirmed,Employee 04,Company 008,GROUP TOUR,DOM,Golden Triangle,2026-04-08,2026-04-10,44,26.0,False
+Record 0442,2026-03-23,Active,Employee 04,Company 321,GROUP TOUR,DOM,Goa,2026-04-22,2024-04-24,100,50.0,True
+Record 0443,2026-03-24,Lost,Employee 09,Company 337,FIT TOUR,INT,Thailand,2026-04-24,2026-04-28,2,1.0,False
+Record 0444,2026-03-25,Lost,Employee 08,Company 052,FIT TOUR,DOM,Kerela,2026-05-07,2026-05-11,2,1.0,False
+Record 0445,2026-03-26,Active,Employee 08,Company 005,GROUP TOUR,DOM,Kerela,2026-06-01,2026-06-04,20,10.0,False
+Record 0446,2026-03-27,Done,Employee 09,Company 178,FIT TOUR,DOM,Shimla Manali,2026-04-06,2026-04-11,2,1.0,False
+Record 0447,2026-03-27,Active,Employee 08,Company 286,GROUP TOUR,INT,Thailand,,,10,5.0,False
+Record 0448,2026-03-27,Done,Employee 04,Company 011,FIT TOUR,,Singapore Malaysia,2026-05-09,2026-05-14,,,False
+Record 0449,2026-03-28,Lost,Employee 09,Company 337,GROUP TOUR,INT,Thailand,2026-05-15,2026-05-20,12,4.0,False
+Record 0450,2026-04-01,Lost,Employee 08,Company 315,GROUP TOUR,DOM,Kerela,2026-05-22,2026-05-25,40,20.0,False
+Record 0451,2026-04-02,Active,Employee 04,Company 321,GROUP TOUR,DOM,Arunanchalam,2026-04-14,2026-04-15,40,20.0,False
+Record 0452,2026-03-31,Done,Employee 03,Company 088,FIT TOUR,DOM,Gt,2026-03-31,2026-04-04,2,1.0,False
+Record 0453,2026-04-06,Confirmed,Employee 04,Company 030,GROUP TOUR,DOM,Delhi Cphi,2026-11-22,2026-11-25,80,50.0,False
+Record 0454,2026-04-06,Lost,Employee 09,Company 349,FIT TOUR,INT,Bangkok,2026-05-18,2026-05-23,2,1.0,False
+Record 0455,2026-04-06,Active,Employee 04,Company 170,GROUP TOUR,INT,Pattaya,,,20,40.0,False
+Record 0456,2026-04-07,Lost,Employee 04,Company 308,FIT TOUR,DOM,Goa,2026-05-03,2026-05-06,1,2.0,False
+Record 0457,2026-04-07,Lost,Employee 09,Company 106,FIT TOUR,BOTH,Vietnam,2026-04-22,2026-04-29,2,1.0,False
+Record 0458,2026-04-08,Lost,Employee 09,Company 363,FIT TOUR,DOM,Delhi,2026-05-08,2026-05-14,3,1.0,False
+Record 0459,2026-04-09,Lost,Employee 09,Company 125,GROUP TOUR,DOM,Kerala/ Vizak,2026-05-10,2026-05-14,15,5.0,False
+Record 0460,2026-04-09,Active,Employee 08,Company 252,FIT TOUR,INT,Bali,2026-05-20,2026-05-28,3,1.0,False
+Record 0461,2026-04-10,Done,Employee 09,Company 199,GROUP TOUR,DOM,"Up, Bihar",2026-04-30,2026-05-04,12,4.0,False
+Record 0462,2026-04-11,Active,Employee 03,Company 222,GROUP TOUR,INT,Thailand,2026-07-01,2026-07-04,40,20.0,False
+Record 0463,2026-04-11,Done,Employee 04,Company 011,GROUP TOUR,DOM,Agra Delhi,2026-04-22,2026-04-24,10,7.0,False
+Record 0464,2026-04-13,Done,Employee 03,Company 278,FIT TOUR,DOM,Leh Laddak,2026-05-17,2026-05-21,3,9.0,False
+Record 0465,2026-04-15,Active,Employee 04,Company 127,GROUP TOUR,INT,Thailand,2026-04-28,2026-05-02,5,10.0,False
+Record 0466,2026-04-18,Active,Employee 04,Company 008,FIT TOUR,DOM,Shimla,2026-05-13,2026-05-15,3,4.0,False
+Record 0467,2026-04-20,Active,Employee 04,Company 208,GROUP TOUR,DOM,Kerala,2026-08-03,2026-08-03,60,120.0,False
+Record 0468,2026-04-20,Done,Employee 03,Company 011,FIT TOUR,DOM,Kashmir,2026-04-22,2026-04-26,1,2.0,False
+Record 0469,2026-04-20,Active,Employee 04,Company 027,GROUP TOUR,DOM,Goa,2026-05-20,2026-05-23,12,,False
+Record 0470,2026-04-21,Active,Employee 08,Company 313,FIT TOUR,INT,Vietnam,2026-06-10,2026-06-15,8,4.0,False
+Record 0471,2026-04-21,Lost,Employee 09,Company 202,FIT TOUR,INT,Bali,2026-04-30,2026-05-05,4,1.0,False
+Record 0472,2026-04-24,Lost,Employee 09,Company 189,FIT TOUR,INT,Thailand,2026-05-02,2026-05-07,2,1.0,False
+Record 0473,2026-04-27,Active,Employee 08,,GROUP TOUR,DOM,Hyderabad,2026-08-26,2026-08-28,40,20.0,False
+Record 0474,2026-04-29,Lost,Employee 09,Company 135,GROUP TOUR,DOM,"Del, Mathura",2026-05-30,2026-05-03,12,5.0,True
+Record 0475,2026-05-05,Lost,Employee 09,Company 185,FIT TOUR,DOM,Karnataka Trips,,,,,False
+Record 0476,2026-05-05,Done,Employee 09,Company 074,GROUP TOUR,DOM,Sikkim Darjelling,2026-05-20,2026-05-26,21,6.0,False
+Record 0477,2026-05-05,Done,Employee 04,Company 317,FIT TOUR,DOM,Badrinath Hotel,2026-05-12,2026-05-15,4,2.0,False
+Record 0478,2026-05-07,Active,Employee 03,Company 239,FIT TOUR,DOM,Goa,2026-05-31,2026-06-04,2,1.0,False
+Record 0479,2026-05-07,Done,Employee 09,Company 282,FIT TOUR,DOM,Gujarat,,,6,3.0,False
+Record 0480,2026-05-07,Active,Employee 04,Company 199,FIT TOUR,DOM,Kerla,2025-05-21,2025-05-25,2,1.0,False
+Record 0481,2026-05-07,Active,Employee 04,Company 310,FIT TOUR,INT,Sing/ Mala,2026-05-18,2026-05-23,4,2.0,False
+Record 0482,2026-05-12,Lost,Employee 09,Company 033,GROUP TOUR,BOTH,Karnataka/ Singapore,2026-06-07,2026-06-13,12,,False
+Record 0483,2026-05-13,Active,Employee 08,Company 179,FIT TOUR,INT,Singapore,2026-06-15,2026-06-19,6,3.0,False
+Record 0484,2026-05-14,Lost,Employee 09,Company 150,FIT TOUR,DOM,Shimla Manali,2026-05-17,2026-05-22,5,2.0,False
+Record 0485,2026-05-16,Lost,Employee 09,Company 294,GROUP TOUR,DOM,Sikkim Darjeeling,2026-05-25,2026-05-29,14,4.0,False
+Record 0486,2026-05-16,Active,Employee 08,Company 118,FIT TOUR,DOM,Manali / Shimla,2026-05-25,2026-05-29,5,2.0,False
+Record 0487,2026-05-16,Lost,Employee 09,Company 071,,,,,,,,False
+Record 0488,2026-05-18,Active,Employee 04,Company 068,GROUP TOUR,DOM,Goa And Delhi,2026-07-28,2026-08-01,13,24.0,False
+Record 0489,2026-05-19,Lost,Employee 09,Company 131,GROUP TOUR,DOM,Kashmir/ Sikkim Darj,2026-05-31,2026-06-05,14,6.0,False
+Record 0490,2026-05-20,Lost,Employee 09,Company 025,FIT TOUR,DOM,Sikkim Darjeeling,2026-06-08,2026-06-14,2,1.0,False
+Record 0491,2026-05-25,Lost,Employee 09,Company 048,FIT TOUR,DOM,Shimla Manali,2026-05-27,2026-05-30,2,1.0,False
+Record 0492,2026-05-26,Done,Employee 09,Company 057,FIT TOUR,DOM,Kerala,2026-07-28,2026-07-30,5,2.0,False
+Record 0493,2026-05-26,Active,Employee 08,Company 296,GROUP TOUR,INT,Thailand,2026-07-17,2026-07-23,26,12.0,False
+Record 0494,2026-05-27,Active,Employee 04,Company 030,FIT TOUR,DOM,Manali,2026-06-06,2026-06-09,4,1.0,False
+Record 0495,2026-05-27,Lost,Employee 09,Company 194,GROUP TOUR,DOM,Sikkim Darjeeling,2026-06-10,2026-06-15,18,6.0,False
+Record 0496,2026-05-29,Active,Employee 03,Company 030,FIT TOUR,DOM,Shimla,2026-06-06,2026-06-10,3,1.0,False
+Record 0497,2026-05-29,Active,Employee 03,Company 140,GROUP TOUR,DOM,"Mysore, Ooty",2026-06-04,2026-06-07,20,10.0,False
+Record 0498,2026-05-29,Done,Employee 04,Company 049,GROUP TOUR,INT,Bhutan,2026-06-05,,10,4.0,False
+Record 0499,2026-06-01,Active,Employee 04,,FIT TOUR,INT,Thailand,2026-06-16,2026-06-20,4,2.0,False
+Record 0500,2026-06-01,Active,Employee 03,Company 153,FIT TOUR,INT,Vetnaam,2026-09-02,2026-09-09,4,2.0,False
+Record 0501,2026-06-01,Active,Employee 04,Company 181,GROUP TOUR,INT,Thailand,2026-09-23,2026-09-26,20,10.0,False
+Record 0502,2026-06-01,Lost,Employee 09,,FIT TOUR,INT,Thailand,2026-07-01,2026-07-06,8,4.0,False
+Record 0503,2026-06-02,Active,Employee 04,Company 151,FIT TOUR,INT,Thailand,,,4,2.0,False
+Record 0504,2026-06-03,Done,Employee 03,Company 108,FIT TOUR,DOM,"Goa,Gokarna",2026-06-07,2026-06-12,8,4.0,False
+Record 0505,2026-06-03,Done,Employee 09,Company 009,FIT TOUR,DOM,Kerala,2026-06-07,2026-06-13,4,2.0,False
+Record 0506,2026-06-03,Active,Employee 03,,FIT TOUR,DOM,Goa,2026-06-09,2026-06-12,4,2.0,False
+Record 0507,2026-06-04,Active,Employee 03,Company 039,FIT TOUR,DOM,"Shimla, Manali",2026-06-10,2026-06-14,4,2.0,False
+Record 0508,2026-06-04,Active,Employee 04,Company 350,FIT TOUR,DOM,Goa,2026-06-12,2026-06-15,3,1.0,False
+Record 0509,2026-06-05,Done,Employee 09,Company 051,FIT TOUR,DOM,Shimla Manali,2026-06-13,2026-06-18,5,2.0,False
+Record 0510,2026-06-09,Active,Employee 03,Company 018,FIT TOUR,DOM,Asam,2026-07-01,2026-07-06,5,2.0,False
+Record 0511,2026-06-13,Active,Employee 03,Company 041,FIT TOUR,INT,Thailand,2026-06-15,2026-06-19,3,1.0,False
+Record 0512,2026-06-15,Active,Employee 04,Company 063,GROUP TOUR,DOM,Agra Delhi Jaipur,2026-07-03,2026-07-06,12,8.0,False
+Record 0513,2026-06-15,Active,Employee 03,Company 040,FIT TOUR,INT,Thailand,2026-07-03,2026-07-06,4,2.0,False
+Record 0514,2026-06-16,Active,Employee 03,Company 094,FIT TOUR,INT,Vietnam,2026-07-09,2026-07-14,6,3.0,False
+Record 0515,2026-06-19,Active,Employee 03,Company 303,GROUP TOUR,DOM,Goa,2026-06-21,2026-06-23,20,10.0,False
+Record 0516,2026-06-20,Lost,Employee 09,Company 093,FIT TOUR,DOM,Kerala Tamilnadu,2026-08-06,,,,False
+Record 0517,2026-06-20,Done,Employee 03,Company 214,GROUP TOUR,DOM,Goa,2026-06-22,2026-06-25,12,5.0,False
+Record 0518,2026-06-23,Active,Employee 04,,FIT TOUR,DOM,Delhi Agra,2026-06-26,2026-06-28,2,2.0,False
+Record 0519,2026-06-23,Done,Employee 03,Company 143,FIT TOUR,DOM,Goa,2026-06-23,2026-06-27,12,7.0,False
+Record 0520,2026-06-24,Lost,Employee 04,Company 055,GROUP TOUR,DOM,Goa,2026-09-15,2026-07-08,25,13.0,True
+Record 0521,2026-06-24,Done,Employee 09,Company 110,FIT TOUR,INT,Phuket Krabi/ Pattayabkk,2026-07-05,2026-07-09,6,3.0,False
+Record 0522,2026-06-25,Active,Employee 04,Company 238,FIT TOUR,DOM,Kerla/ Kashmir,2026-07-28,2026-07-31,7,7.0,False
+Record 0523,2026-06-27,Active,Employee 04,,GROUP TOUR,INT,Thailand,2026-08-02,2026-08-06,10,5.0,False
+Record 0524,2026-06-28,Lost,Employee 09,Company 211,FIT TOUR,INT,Thailand,2026-08-18,,,,False
+Record 0525,2026-07-01,Active,Employee 04,Company 246,FIT TOUR,INT,Bali/ Bkk/ Vietnam,,,,,False
+Record 0526,2026-07-02,Lost,Employee 04,Company 089,FIT TOUR,DOM,Goa,2026-08-13,2026-08-15,19,5.0,False
+Record 0527,2026-07-02,Active,Employee 04,,GROUP TOUR,DOM,Sikkim -Darjeeling,2026-09-12,2026-09-15,76,38.0,False
+Record 0528,2026-07-03,Lost,Employee 09,Company 276,FIT TOUR,DOM,Goa,2026-07-14,2026-07-17,4,2.0,False
+Record 0529,2026-07-06,Done,Employee 09,Company 160,GROUP TOUR,DOM,Kerala,2026-07-20,2026-07-26,12,4.0,False
+Record 0530,2026-07-14,Done,Employee 09,Company 036,GROUP TOUR,DOM,Goa,2026-07-25,2026-07-30,13,4.0,False
+Record 0531,2026-07-18,Lost,Employee 09,Company 265,GROUP TOUR,DOM,Meghalaya/Guwahati,2026-10-10,2026-10-20,12,4.0,False
+Record 0532,2026-07-18,Active,,Company 253,GROUP TOUR,DOM,Goa,2026-10-26,2026-10-30,40,20.0,False
+Record 0533,2026-07-19,Active,,Company 253,FIT TOUR,INT,Dubai,2026-10-28,2026-11-02,4,2.0,False
+Record 0534,2026-07-23,Active,,Company 314,FIT TOUR,DOM,Udaipur/ Coorg,2026-10-17,2026-10-21,6,2.0,False
+Record 0535,2026-07-23,Active,Employee 04,,FIT TOUR,INT,Singapore Malaysia,2026-08-13,2026-08-18,4,2.0,False
+Record 0536,2026-07-23,Lost,Employee 09,Company 220,FIT TOUR,INT,Bali,2026-08-12,2026-08-17,4,1.0,False
+Record 0537,2026-08-01,Done,Employee 09,Company 235,FIT TOUR,INT,Thailand,2026-08-06,2026-08-10,5,2.0,False
+Record 0538,2026-08-05,Done,Employee 04,Company 011,FIT TOUR,DOM,Agra Delhi,2026-08-19,2026-08-21,3,3.0,False
+Record 0539,2026-08-05,Done,Employee 04,Company 011,FIT TOUR,DOM,Agra Delhi,2026-08-27,2026-08-29,3,3.0,False
+Record 0540,2026-08-05,Done,Employee 04,Company 011,GROUP TOUR,DOM,Darjeeling,2026-08-20,2026-08-23,55,25.0,False
+Record 0541,2026-08-05,Done,Employee 04,Company 011,FIT TOUR,DOM,"Jaipur, Agra, Mathura And Delhi",2023-08-22,2023-08-28,2,2.0,False
+Record 0542,2026-08-05,Lost,Employee 09,Company 243,FIT TOUR,DOM,Lonavala,2026-08-13,2026-08-16,5,2.0,False
+Record 0543,2026-08-04,Lost,Employee 09,Company 200,FIT TOUR,DOM,Tamilnadu Kerala,2026-08-11,,,,False
+Record 0544,2026-08-04,Lost,Employee 09,Company 154,GROUP TOUR,DOM,Goa,2026-09-25,2026-09-27,16,8.0,False
+Record 0545,2026-08-04,Active,,Company 247,GROUP TOUR,DOM,Goa,2026-10-10,2026-10-12,50,25.0,False
+Record 0546,2026-08-11,Active,Employee 04,Company 011,GROUP TOUR,DOM,Delhi Agra,2026-08-26,2026-08-29,10,5.0,False
+Record 0547,2026-08-13,Done,Employee 04,Company 336,GROUP TOUR,DOM,Vizag,2026-09-12,2026-09-13,26,13.0,False
+Record 0548,2026-08-13,Active,,Company 016,GROUP TOUR,DOM,Kashi Ayodhya Prayagraj,2027-03-19,2027-03-22,18,9.0,False
+Record 0549,2026-08-13,Active,Employee 04,Company 274,GROUP TOUR,DOM,Ujjain,2026-10-01,2026-10-04,50,25.0,False
+Record 0550,2026-08-13,Active,Employee 09,Company 306,FIT TOUR,DOM,Darjeeling,2026-09-11,2026-09-14,2,1.0,False
+Record 0551,2026-08-14,Active,Employee 04,Company 086,FIT TOUR,INT,Bali,2026-10-01,2026-10-05,8,4.0,False
+Record 0552,2026-08-14,Lost,Employee 09,Company 152,GROUP TOUR,DOM,"Kerala, Cordellia",2026-10-23,2026-10-26,20,10.0,False
+Record 0553,2026-08-20,Active,Employee 04,Company 020,GROUP TOUR,INT,Bali,2027-03-03,2027-03-07,25,,False
+Record 0554,2026-08-23,Confirmed,Employee 04,Company 166,,,,,,,,False
+Record 0555,2026-08-23,Confirmed,Employee 04,Company 348,,,,,,,,False
+Record 0556,2026-08-25,Lost,Employee 09,Company 269,FIT TOUR,INT,Thailand,2026-10-19,2026-10-23,5,2.0,False
+Record 0557,2026-08-25,Lost,Employee 09,Company 224,GROUP TOUR,DOM,Kerala,2026-09-04,2026-09-06,20,10.0,False
+Record 0558,2026-08-25,Lost,Employee 09,Company 240,FIT TOUR,INT,Phuket Bangkok,2026-11-15,2026-11-20,4,2.0,False
+Record 0559,2026-08-27,Active,Employee 10,Company 213,FIT TOUR,DOM,Kedarnath Badrinath,2027-05-11,2027-05-16,7,2.0,False
+Record 0560,2026-08-27,Lost,Employee 09,Company 152,FIT TOUR,INT,Thailand,2026-10-05,2026-10-09,5,2.0,False
+Record 0561,2026-09-01,Active,,,FIT TOUR,DOM,Darjeeling/Gangtok,2026-10-02,2026-10-05,8,4.0,False
+Record 0562,2026-09-03,Lost,Employee 09,Company 230,FIT TOUR,INT,Thailand,2026-09-20,,2,1.0,False
+Record 0563,2026-09-03,Active,Employee 09,Company 215,,,,,,,,False
+Record 0564,2026-09-03,Active,Employee 09,Company 325,FIT TOUR,INT,Bhutan,2026-10-02,,6,3.0,False
+Record 0565,2026-09-07,Active,Employee 03,Company 280,FIT TOUR,DOM,Goa,2026-09-18,2026-09-20,4,2.0,False
+Record 0566,2026-09-15,Active,Employee 04,,GROUP TOUR,DOM,Andamans,2026-10-02,2026-10-05,13,6.0,False
+Record 0567,2026-09-16,Active,Employee 03,Company 291,FIT TOUR,INT,Sri Lanka,2027-01-04,2027-01-09,2,1.0,False
+Record 0568,2026-09-17,Confirmed,Employee 09,Company 192,FIT TOUR,DOM,"Kerla,Panduchery",2026-12-11,2026-12-14,4,1.0,False
+Record 0569,2026-09-17,Active,Employee 03,Company 019,FIT TOUR,DOM,Coorg,,,2,1.0,False
+Record 0570,2026-09-17,Active,Employee 04,Company 011,GROUP TOUR,DOM,Golden Triangle,,,13,13.0,False
+Record 0571,2026-09-19,Confirmed,Employee 10,Company 250,FIT TOUR,DOM,Udupi 2N3D,2026-10-10,2026-10-12,4,1.0,False
+Record 0572,2026-09-19,Active,Employee 04,Company 034,GROUP TOUR,DOM,Panduchery,,,15,7.0,False
+Record 0573,2026-09-21,Lost,Employee 09,Company 104,FIT TOUR,DOM,Delhi Agra,2026-10-28,2026-11-01,5,2.0,False
+Record 0574,2026-09-21,Lost,Employee 09,Company 116,FIT TOUR,INT,Singapore Malaysia,2026-11-28,,2,1.0,False
+Record 0575,2026-09-22,Active,Employee 03,Company 084,FIT TOUR,INT,Singapore Malaysia,,,2,,False
+Record 0576,2026-09-22,Active,Employee 04,Company 186,FIT TOUR,DOM,Nainital,2026-12-03,2026-12-06,3,1.0,False
+Record 0577,2026-09-24,Confirmed,Employee 09,Company 074,,INT,Vietnam7N8D,2026-12-02,2026-12-09,11,6.0,False
+Record 0578,2026-09-24,Done,Employee 09,Company 335,GROUP TOUR,DOM,Only Hotel,2026-10-17,2026-10-19,14,4.0,False
+Record 0579,2026-09-25,Done,Employee 03,Company 210,GROUP TOUR,DOM,Goa,,,12,,False
+Record 0580,2026-09-26,Done,Employee 09,Company 065,FIT TOUR,DOM,Kerla,,,2,4.0,False
+Record 0581,2026-09-29,Active,Employee 04,Company 011,FIT TOUR,DOM,Shimla,,,2,3.0,False
+Record 0582,2026-09-30,Active,Employee 01,Company 119,FIT TOUR,INT,Thailand,,,1,2.0,False
+Record 0583,2026-09-30,Active,Employee 03,Company 309,GROUP TOUR,DOM,Kashmir,,,10,20.0,False
+Record 0584,2026-10-01,Active,Employee 03,Company 100,FIT TOUR,INT,Indonesia,,,2,4.0,False
+Record 0585,2026-10-01,Done,Employee 09,Company 223,FIT TOUR,INT,Thailand,2026-10-15,2026-10-20,8,4.0,False
+Record 0586,2026-10-03,Confirmed,Employee 10,Company 209,FIT TOUR,DOM,Pondicherry,2026-10-17,2026-10-21,8,2.0,False
+Record 0587,2026-10-06,Active,Employee 04,Company 011,GROUP TOUR,DOM,Kerla,,,35,35.0,False
+Record 0588,2026-10-07,Lost,Employee 09,Company 330,FIT TOUR,DOM,North East,,,,,False
+Record 0589,2026-10-08,Lost,Employee 10,Company 204,FIT TOUR,INT,Sri Lanka,2026-10-30,2026-11-04,4,8.0,False
+Record 0590,2026-10-09,Active,Employee 03,Company 059,GROUP TOUR,INT,Thailand,,,65,130.0,False
+Record 0591,2026-10-12,Active,Employee 04,Company 297,FIT TOUR,DOM,Golden Triangle,,,,,False
+Record 0592,2026-10-09,Confirmed,Employee 09,Company 037,FIT TOUR,DOM,Kerala,2026-11-17,2026-11-20,2,1.0,False
+Record 0593,2026-10-12,Lost,Employee 09,Company 360,FIT TOUR,DOM,Ootymysore,2026-10-17,2026-10-21,6,2.0,False
+Record 0594,2026-10-14,Lost,Employee 09,Company 165,FIT TOUR,DOM,Darjellinggangtok/Shimlamanali,2026-10-17,2026-10-21,4,2.0,False
+Record 0595,2026-10-22,Lost,Employee 09,Company 266,FIT TOUR,INT,Srilanka,2026-12-21,2026-12-31,7,3.0,False
+Record 0596,2026-10-27,Lost,Employee 09,Company 205,FIT TOUR,DOM,Shimla Manali,2026-12-12,2026-12-17,5,2.0,False
+Record 0597,2026-10-28,Lost,Employee 09,Company 344,FIT TOUR,INT,Vietnam Cambodia,2026-12-21,2026-12-27,2,1.0,False
+Record 0598,2026-10-28,Lost,Employee 09,Company 091,FIT TOUR,DOM,Rajasthan,2026-12-12,,2,1.0,False
+Record 0599,2026-10-30,Active,Employee 03,Company 163,GROUP TOUR,DOM,Goa,2026-11-28,2026-11-30,,,False
+Record 0600,2026-10-30,Confirmed,Employee 03,Company 011,FIT TOUR,DOM,Andamans,2026-11-13,2026-11-16,2,1.0,False
+Record 0601,2026-11-01,Confirmed,Employee 04,Company 011,FIT TOUR,,,,,,,False
+Record 0602,2026-11-02,Active,Employee 04,Company 011,GROUP TOUR,INT,Dubai,2026-11-28,2026-12-01,20,10.0,False
+Record 0603,2026-11-06,Confirmed,Employee 03,Company 260,GROUP TOUR,DOM,Goa,2026-11-25,2026-11-29,36,12.0,False
+Record 0604,2026-11-05,Lost,Employee 10,Company 263,FIT TOUR,DOM,Mysore & Coorg,2026-11-27,2026-12-01,2,1.0,False
+Record 0605,2026-11-10,Active,Employee 03,Company 257,FIT TOUR,INT,Thailand,2026-12-15,2026-12-19,8,3.0,False
+Record 0606,2026-11-11,Active,Employee 03,Company 078,FIT TOUR,DOM,Manali,2026-12-14,2026-12-19,2,1.0,False
+Record 0607,2026-11-13,Active,Employee 03,Company 136,FIT TOUR,DOM,Shimla/Manali,2026-12-02,2026-12-06,6,2.0,False
+Record 0608,2026-11-14,Active,Employee 10,Company 295,FIT TOUR,DOM,Manali,2026-12-03,2026-12-06,2,1.0,False
+Record 0609,2026-11-16,Active,Employee 03,Company 276,FIT TOUR,INT,Dubai,2027-01-09,2027-01-15,2,1.0,False
+Record 0610,2026-11-16,Confirmed,Employee 09,Company 290,FIT TOUR,INT,Bali,2026-12-20,2026-12-27,6,,False
+Record 0611,2026-11-17,Confirmed,Employee 03,Company 182,FIT TOUR,INT,Vietnam,2027-01-14,2027-01-21,6,3.0,False
+Record 0612,2026-11-19,Active,Employee 10,Company 201,FIT TOUR,DOM,North East,2026-12-03,2026-12-12,2,1.0,False
+Record 0613,2026-11-19,Confirmed,Employee 03,Company 088,FIT TOUR,DOM,Delhi Agra,2026-11-20,2026-11-22,4,2.0,False
+Record 0614,2026-11-21,Active,Employee 03,Company 011,FIT TOUR,INT,Vietnam,2026-12-24,2026-12-28,3,1.0,False
+Record 0615,2026-11-23,Confirmed,Employee 03,Company 323,FIT TOUR,DOM,Goa,2026-11-26,2026-11-28,2,1.0,False
+Record 0616,2026-11-28,Active,Employee 03,Company 164,FIT TOUR,DOM,North East,2026-12-16,2026-12-20,8,3.0,False
+Record 0617,2026-11-28,Active,Employee 03,Company 011,FIT TOUR,INT,Singapore/Malaysia,2026-12-20,2026-12-25,4,2.0,False
