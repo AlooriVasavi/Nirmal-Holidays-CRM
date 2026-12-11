@@ -78,3 +78,7 @@ The analysis covers 617 CRM records, including 19 confirmed leads and a booking 
 ## 9. Data Privacy
 
 This repository contains anonymized data for portfolio and educational purposes. Original customer contact details and confidential business information are not included.
+
+## 10. Power BI Dashboard Preview
+
+![Nirmal Holidays CRM Dashboard](04_PowerBI/Travel_CRM_Dashboard_Preview.png)
